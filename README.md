@@ -2,6 +2,8 @@
 
 This project performs a comparative analysis of Machine Learning (Random Forest and SVM) and Deep Learning (CNN) models to classify images of coffee plantations into "Ripe" and "Unripe" categories.
 
+**Authors:** *Mohammed Bin Ali Maqqavi*, *Muhammed Nihal*, and *Mohammed Abdul Haris*
+
 ## Project Overview
 * **Objective:** To distinguish between ripe and unripe coffee cherries using various computational models.
 * **Models Compared:** Random Forest, Support Vector Machine (SVM), and a Convolutional Neural Network (CNN).
